@@ -1,1 +1,1 @@
-{"hours":1,"species":[],"as_of":"2026-12-10T00:07:13+00:00"}
+{"hours":1,"species":[{"sci":"Erithacus rubecula","com":"European Robin","n":1,"best_conf":0.724,"last_seen":"2026-12-10 00:43:28","top_file":"European_Robin-72-2026-12-10-birdnet-00:43:28.mp3","top_at":"2026-12-10 00:43:28"},{"sci":"Turdus iliacus","com":"Redwing","n":1,"best_conf":0.878,"last_seen":"2026-12-10 00:39:40","top_file":"Redwing-88-2026-12-10-birdnet-00:39:40.mp3","top_at":"2026-12-10 00:39:40"}],"as_of":"2026-12-10T01:07:11+00:00"}
